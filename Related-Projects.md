@@ -14,7 +14,7 @@
 ## Libraries
 
 - [typst-slides](https://github.com/andreasKroepelin/typst-slides): use typst to create slides (beamers)
-- [typst-tablex](https://github.com/PgBiel/typst-tablex): More powerful and customizable tables in Typst.
+- [typst-tablex](https://github.com/PgBiel/typst-tablex): More powerful and customizable tables in Typst
 
 ## Templates
 
