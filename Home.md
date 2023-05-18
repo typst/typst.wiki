@@ -17,6 +17,10 @@ Welcome to typst wiki! The following is a list of related projects.
 - [typst.nvim](https://github.com/SeniorMars/typst.nvim): neovim syntax highlight for typst which depends on treesitter
 - [coc-typst](https://github.com/SeniorMars/coc-typst): vim's LSP plugin which depends on coc.nvim, depends on typst-lsp
 
+### Kakoune
+
+- [typst.kak](https://gitlab.com/john_t/typst.kak): kakoune syntax highlight for typst
+
 ## Libraries
 
 - [typst-slides](https://github.com/andreasKroepelin/typst-slides): use typst to create slides (beamers)
