@@ -30,3 +30,4 @@ Welcome to typst wiki! The following is a list of related projects.
 
 - [pkuthss-typst](https://github.com/lucifer1004/pkuthss-typst): PKU thesis
 - [BUAA-typst](https://github.com/cherichy/BUAA-typst): BUAA thesis
+- [AwesomeCV-Typst](https://github.com/mintyfrankie/awesomeCV-Typst): An opinionated, relived CV template inspired by the LaTeX Awesome-CV project, but with multilingual support and more automations
